@@ -1,0 +1,25 @@
+date,latitude,longitude,region,fish_species,fish_abundance,catch_quantity
+2024-01-10,18.9,72.8,Arabian Sea,Indian mackerel,420,180
+2024-02-18,17.8,73.5,Arabian Sea,Yellowfin tuna,185,92
+2024-03-12,13.1,80.3,Bay of Bengal,Indian mackerel,510,220
+2024-04-21,12.6,81.1,Bay of Bengal,Skipjack tuna,260,115
+2024-05-17,8.4,76.2,Indian Ocean,Anchovy,620,310
+2024-06-28,9.2,77.1,Indian Ocean,Yellowfin tuna,145,64
+2024-07-19,19.5,71.4,Arabian Sea,Indian mackerel,205,88
+2024-08-15,14.2,81.8,Bay of Bengal,Skipjack tuna,180,72
+2024-09-09,10.1,75.4,Indian Ocean,Anchovy,575,288
+2024-10-11,18.2,72.1,Arabian Sea,Yellowfin tuna,168,75
+2024-11-16,13.7,80.7,Bay of Bengal,Indian mackerel,390,163
+2024-12-08,8.8,76.8,Indian Ocean,Anchovy,680,340
+2025-01-14,19.2,72.5,Arabian Sea,Oil sardine,455,205
+2025-02-22,16.9,73.9,Arabian Sea,Indian squid,330,142
+2025-03-18,14.0,80.6,Bay of Bengal,Hilsa,290,128
+2025-04-26,11.9,82.0,Bay of Bengal,Seer fish,240,105
+2025-05-20,8.1,76.5,Indian Ocean,Bombay duck,375,168
+2025-06-30,9.8,77.6,Indian Ocean,Red snapper,215,91
+2025-07-23,20.1,70.9,Arabian Sea,Oil sardine,180,74
+2025-08-19,15.0,82.4,Bay of Bengal,Hilsa,410,186
+2025-09-14,10.7,75.0,Indian Ocean,Indian squid,360,155
+2025-10-17,18.6,71.8,Arabian Sea,Seer fish,265,116
+2025-11-21,13.3,81.2,Bay of Bengal,Bombay duck,305,132
+2025-12-12,9.1,77.2,Indian Ocean,Red snapper,195,83
